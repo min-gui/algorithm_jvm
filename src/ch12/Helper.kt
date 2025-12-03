@@ -6,4 +6,5 @@ fun main() {
 
     val name = "개발자"
     println("$name 님, 환영합니다.")
+
 }
